@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_height="match_parent"
+    tools:context=".Carts">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_height="wrap_content"
+        tools:context=".cart">
+
+        <TextView
+            android:id="@+id/cart"
+            android:layout_width="424dp"
+            android:layout_height="77dp"
+            android:background="?attr/actionModeSplitBackground"
+            android:text="MARKET CART"
+            android:textColor="@color/white"
+            android:textSize="30sp"
+            android:gravity="center"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:id="@+id/main3"
+        android:layout_width="match_parent"
+        android:layout_height="479dp"
+        android:background="#F6F3F3"
+        android:orientation="horizontal"
+        tools:context=".REGISTRATION">
+
+        <LinearLayout
+            android:id="@+id/main1"
+            android:layout_width="19dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#F6F3F3"
+            android:orientation="vertical"
+            tools:context=".REGISTRATION">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="145dp"
+                android:layout_gravity="center"
+                android:hint="tablet:"
+                android:maxLines="1"
+                android:padding="30dp"
+                android:id="@id/tablet"
+                android:textColorHint="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+            <TextView
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:layout_gravity="center"
+                android:hint="iphone:"
+                android:id="@id/iphone"
+                android:maxLines="1"
+                android:padding="30dp"
+                android:textColorHint="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="184dp"
+                android:layout_gravity="center"
+                android:hint="laptop:"
+                android:id="@id/laptop"
+                android:maxLines="1"
+                android:padding="30dp"
+                android:textColorHint="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/main2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:background="#F6F3F3"
+            android:orientation="vertical"
+            tools:context=".REGISTRATION">
+
+
+
+            <ImageView
+                android:id="@+id/tablet"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:contentDescription="Samsung - 128GB"
+                android:padding="12dp"
+                android:src="@drawable/tablet"
+                tools:layout_editor_absoluteX="305dp"
+                tools:layout_editor_absoluteY="44dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PRICE@14000ksh"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Samsung - 128GB"/>
+
+
+
+            <ImageView
+                android:id="@+id/iphone"
+                android:layout_width="match_parent"
+                android:layout_height="108dp"
+                android:padding="12dp"
+                android:src="@drawable/iphone"
+                android:contentDescription="Samsung - 128GB"
+                tools:layout_editor_absoluteX="305dp"
+                tools:layout_editor_absoluteY="44dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PRICE@132000ksh"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" iPhone 15 Pro Max"/>
+
+
+
+            <ImageView
+                android:id="@+id/laptop"
+                android:layout_width="match_parent"
+                android:layout_height="142dp"
+                android:padding="12dp"
+                android:src="@drawable/laptop"
+                android:contentDescription="Samsung - 128GB"
+                tools:layout_editor_absoluteX="305dp"
+                tools:layout_editor_absoluteY="44dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="PRICE@30000ksh"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text=" hp 16 Gb RAM"/>
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/main4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#F6F3F3"
+            android:orientation="vertical"
+            tools:context=".REGISTRATION">
+
+            <LinearLayout
+                android:id="@+id/main5"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="#F6F3F3"
+                android:orientation="vertical"
+                tools:context=".REGISTRATION">
+
+
+                <CheckBox
+                    android:layout_width="match_parent"
+                    android:layout_height="147dp"
+                    android:text="buy"
+                    android:id="@id/tablet1"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+
+                    />
+
+                <CheckBox
+                    android:layout_width="match_parent"
+                    android:layout_height="147dp"
+                    android:text="buy"
+                    android:id="@+id/iphone1"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+
+                    />
+
+                <CheckBox
+                    android:layout_width="match_parent"
+                    android:layout_height="169dp"
+                    android:padding="20dp"
+                    android:text="buy"
+                    android:textSize="16sp"
+                    android:id="@+id/laptop1"
+                    android:textStyle="bold"
+
+                    />
+
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_height="match_parent"
+        tools:context=".cart">
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="order"
+            android:id="@+id/order"
+            android:textSize="26sp" />
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="delivery details"
+            android:id="@+id/delivery"
+
+            android:textSize="26sp" />
+
+    </LinearLayout>
+
+</LinearLayout>
+
+
+
+
+
+

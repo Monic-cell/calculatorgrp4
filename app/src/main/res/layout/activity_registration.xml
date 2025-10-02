@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/number"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F3F3"
+    android:orientation="vertical"
+    tools:context=".REGISTRATION">
+
+    <LinearLayout
+        android:id="@+id/main3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F6F3F3"
+        android:orientation="horizontal"
+        tools:context=".REGISTRATION">
+
+    <LinearLayout
+        android:id="@+id/main1"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:background="#F6F3F3"
+        android:orientation="vertical"
+        tools:context=".REGISTRATION">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:padding="30dp"
+        android:hint="FIRSTNAME:"
+        android:textColorHint="@color/black"
+
+        android:maxLines="1"
+        android:layout_gravity="center"
+        />
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:padding="30dp"
+        android:hint="LASTNAME:"
+        android:textColorHint="@color/black"
+        android:maxLines="1"
+        android:layout_gravity="center"
+        />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:hint="EMAIL:"
+            android:maxLines="1"
+            android:padding="30dp"
+            android:textColorHint="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="113dp"
+            android:hint="PHONENUMBER:"
+            android:maxLines="1"
+            android:padding="40dp"
+            android:textColorHint="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/main2"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:background="#F6F3F3"
+        android:orientation="vertical"
+        tools:context=".REGISTRATION">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/FIRSTNAME"
+            android:hint="Enter First Name"
+            android:padding="30dp" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Last Name"
+            android:id="@+id/LASTNAME"
+
+            android:padding="30dp" />
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Email"
+            android:id="@+id/EMAIL"
+            android:padding="30dp" />
+
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Phone Number"
+            android:id="@+id/PHONENUMBER"
+            android:padding="30dp" />
+    </LinearLayout>
+    </LinearLayout>
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:hint="GENDER:"
+        android:textColorHint="@color/black"
+        android:id="@+id/GENDER"
+        android:layout_gravity="center"
+
+        />
+
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FEMALE"
+        android:textStyle="bold"
+        android:textSize="18sp"
+
+        />
+
+    <RadioButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="MALE"
+        android:textStyle="bold"
+        android:textSize="18sp"
+
+        />
+
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:padding="30dp"
+        android:hint="SUBMIT:"
+        android:textColorHint="@color/black"
+        android:id="@+id/SUBMIT"
+
+
+        />
+
+
+
+
+</LinearLayout>
+
+
